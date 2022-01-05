@@ -59,7 +59,7 @@
 >     * While the syringe tip is still underwater, draw up 30 mL of water. 
 >     * Pull the syringe out of the water and immediately place the stop cock on the syringe.
 >     * Draw in 30 mL of atmosphere into the syringe and close the stop cock. 
-4. Repeat steps B and C with the other syringe. 
+4. Repeat steps 2 and 3 above with the other syringe. 
 5. Shake both syringes together for 2 minutes 
 6. Putting the equilibrated headspace into an evacuated vial:
 >     * Place the needle on the first syringe and uncap. 
@@ -80,12 +80,11 @@
 >     c. Also remove 40 mL of water from the van dorn and place 20 mL into each Wheaton bottle for methanogenesis assays
 
 2. Sediment Coring (together) 
->     a. One person prepare the corer while the other person gets out the pore water vials, 3 mL syringes, porosity tins, methanogenesis vials, and dish pan. 
+>     a. One person prepare the corer while the other person gets out the pore water vials, 3 mL syringes, porosity tins, and methanogenesis vials
 >     b. Using the hand corer, take a sediment core 
 >     c. Place the plunger in the bottom of the core and dispel the overlying water so the sediment surface is at the top of the core. 
 >     d. Quickly take side cores using the 3 mL syringe from each depth. One subsample will go into the pore water vial and one into the porosity tins
-> > * Use the 5 mL syringe to top off the pore water vials with NaCl solution so there is zero headspace. Cap with a septa and crimp cap
-> > * Be sure to record the volume of each porosity tin sample
->     e. Using the 30 mL sawed off syringe, collect 20 mL of surface sediment from the core for the methanogenesis assays
-> > * Place 20 mL of sediment into the properly labeled wheaton bottle
-> > * Cap and place in the cooler
+>     e. Use the 5 mL syringe to top off the pore water vials with NaCl solution so there is zero headspace. Cap with a septa and crimp cap
+>     f. Be sure to record the volume of each porosity tin sample
+>     g. Using the 30 mL sawed off syringe, collect 20 mL of surface sediment from the core for the methanogenesis assays
+>     h. Place 20 mL of sediment into the properly labeled wheaton bottle. Cap and place in the cooler
