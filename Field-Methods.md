@@ -51,28 +51,27 @@
 ### PERSON 2: Water and atmosphere GHG samples
 1. Remove the stop cock and needle from the syringe. 
 2. Remove the large bubbles from the syringe plunger
-> > * Draw in ~10 mL of water from the surface of the lake
-> > * Draw in ~5 mL of atmosphere (away from your mouth!)
-> > * Move the bubble of atmosphere around to gather the large bubbles on the syringe plunger. 
-> > * Push the atmosphere out of the syringe above water and then place the syringe underwater to expel all but ~1 mL of water. 
+>     * Draw in ~10 mL of water from the surface of the lake
+>     * Draw in ~5 mL of atmosphere (away from your mouth!)
+>     * Move the bubble of atmosphere around to gather the large bubbles on the syringe plunger. 
+>     * Push the atmosphere out of the syringe above water and then place the syringe underwater to expel all but ~1 mL of water. 
 3. Take a sample of water to be equilibrated with atmosphere
-> > * While the syringe tip is still underwater, draw up 30 mL of water. 
-> > * Pull the syringe out of the water and immediately place the stop cock on the syringe.
-> > * Draw in 30 mL of atmosphere into the syringe and close the stop cock. 
+>     * While the syringe tip is still underwater, draw up 30 mL of water. 
+>     * Pull the syringe out of the water and immediately place the stop cock on the syringe.
+>     * Draw in 30 mL of atmosphere into the syringe and close the stop cock. 
 4. Repeat steps B and C with the other syringe. 
 5. Shake both syringes together for 2 minutes 
 6. Putting the equilibrated headspace into an evacuated vial:
-> > * Place the needle on the first syringe and uncap. 
-> > * Place the properly labeled evacuated vial on the needle, upside down
-> > * Carefully open the stop cock and squeeze 25 mL of headspace into the vial. **_CLOSE THE STOP COCK._** 
-> > * Remove the vial from the needle and place upside down in the carrying container. 
-> > * Recap the needle and remove BOTH the stop cock and needle from the syringe. Dispose of the 30 mL of water. 
+>     * Place the needle on the first syringe and uncap. 
+>     * Place the properly labeled evacuated vial on the needle, upside down
+>     * Carefully open the stop cock and squeeze 25 mL of headspace into the vial. **_CLOSE THE STOP COCK._** 
+>     * Remove the vial from the needle and place upside down in the carrying container. 
+>     * Recap the needle and remove BOTH the stop cock and needle from the syringe. Dispose of the 30 mL of water. 
 7. **Atmosphere sample:** take at one site per location on each sampling day (n=2 total atmosphere samples). 
-> > * There will be extra vials labeled for atmosphere, but these can just be used as back up in case a vial breaks or is uncapped. 
-> > * Hold the syringe with the stop cock on and open above your head. 
-> > * Pump air in and out of the syringe 3x. 
-> > * On the third time, fill to 30 mL and close the stop cock. 
-> > * Put the needle on the stop cock and fill the evacuated vial. 
+>     * Hold the syringe with the stop cock on and open above your head. 
+>     * Pump air in and out of the syringe 3x. 
+>     * On the third time, fill to 30 mL and close the stop cock. 
+>     * Put the needle on the stop cock and fill the evacuated vial. 
 
 ### Both Samplers Together:
 1. Bottom water GHG and Methanogenesis (together)
