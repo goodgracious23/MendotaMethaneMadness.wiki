@@ -3,9 +3,7 @@
 
 2. Evacuate vials for water (n = 4), atmosphere (n = 1), pore water (n = 5), and methanogenesis (n = 6) for each site
 > a. Only the vials for water samples and atmosphere will come out on the boat
-
 > b. Only 2 atmosphere vials are needed for each sampling day
-
 > c. Evacuate a couple of extra vials to bring out on the boat just in case there is an accident or the vials are needed.
 
 3. Label and fill the sediment pore water serum vials
