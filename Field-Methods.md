@@ -4,10 +4,12 @@
 > a. Only the vials for water samples and atmosphere will come out on the boat
 > b. Only 2 atmosphere vials are needed for each sampling day
 > c. Evacuate a couple of extra vials to bring out on the boat just in case there is an accident or the vials are needed.
+
 3. Label and fill the sediment pore water serum vials
 > a. There should be 5 serum bottles per site – 1 cm, 5 cm, 10 cm, 15 cm, 20 cm
 > b. Use the saturated NaCl solution to fill the serum bottles 5/6 full and cap with a red septa. 
 > c. Be sure to bring a bottle of extra NaCl solution in the cooler for sampling
+
 4. Label and then pre-weight glass vials for sediment bulk density
 > a. There should be 5 vials per site – 1 cm, 5 cm, 10 cm, 15 cm, 20 cm
 > b. Be sure to label before weighing. Weights should be recorded with the caps off
